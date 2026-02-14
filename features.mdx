@@ -1,0 +1,146 @@
+---
+title: Core Features of Cercle IA
+description: Explore the essential tools and capabilities of Cercle IA, from model comparison to prompt management and privacy protections.
+---
+
+## Overview
+
+Cercle IA empowers you to leverage multiple AI models in one place. Compare responses side-by-side, manage reusable prompts, protect sensitive data, build custom agents, and access private models for maximum confidentiality. These features streamline your workflow and ensure secure, efficient AI interactions.
+
+<Columns cols={3}>
+  <Card title="Model Comparison" icon="zap" href="#model-comparison">
+    Get responses from ChatGPT, Claude, Gemini, and more in one view.
+  </Card>
+  <Card title="Prompt Library" icon="book-open" href="#prompt-library">
+    Save and reuse optimized prompt templates.
+  </Card>
+  <Card title="Data Anonymization" icon="shield" href="#data-anonymization">
+    Automatically scrub sensitive info before queries.
+  </Card>
+  <Card title="Custom Agents" icon="settings" href="#custom-agents">
+    Assemble tailored AI workflows.
+  </Card>
+  <Card title="Private Models" icon="lock" href="#private-models">
+    Run local GPTs for confidential data.
+  </Card>
+</Columns>
+
+## Compare AI Model Responses
+
+Select multiple models and submit a single prompt to see parallel outputs. This helps you identify the best model for tasks like analysis, coding, or research.
+
+<Tabs default-tab="1">
+  <Tab title="Analysis Task" icon="bar-chart">
+    Compare structured data insights across models.
+    
+    ```javascript
+    // Example prompt for comparison
+    "Analyze sales data: revenue up 15%, churn down 5%. Key trends?"
+    ```
+    
+    <Callout kind="tip">
+      Models like Claude excel in reasoning, while Gemini shines in data visualization.
+    </Callout>
+  </Tab>
+  <Tab title="Code Generation" icon="code">
+    Generate and compare code snippets.
+    
+    ```python
+    # Prompt: "Write a Python function to sort a list of dicts by key"
+    def sort_dicts_by_key(items, key):
+        return sorted(items, key=lambda x: x[key])
+    ```
+  </Tab>
+  <Tab title="Creative Writing" icon="edit-3">
+    Evaluate stylistic differences.
+    
+    ```markdown
+    Prompt: "Write a product description for a smartwatch"
+    ```
+  </Tab>
+</Tabs>
+
+## Prompt Library
+
+Build a library of reusable templates to standardize queries and boost productivity.
+
+<Steps>
+  <Step title="Create Prompt" icon="plus">
+    Click the library icon and define your template with variables.
+    
+    <CodeGroup tabs="JSON,YAML">
+    ````json
+    {
+      "task": "summarize",
+      "content": "{input_text}",
+      "length": "short"
+    }
+    ````
+    ````yaml
+    task: summarize
+    content: {input_text}
+    length: short
+    ````
+    </CodeGroup>
+  </Step>
+  <Step title="Save and Reuse" icon="save">
+    Name your prompt and categorize it (e.g., "Research", "Code").
+  </Step>
+  <Step title="Apply Variables" icon="play">
+    Fill placeholders like `{input_text}` and run across models.
+  </Step>
+</Steps>
+
+## Anonymize Sensitive Data
+
+Protect privacy by automatically redacting PII before sending queries to external models.
+
+<Callout kind="alert" title="Security First">
+  Always anonymize client names, emails, or financial data. Cercle IA scans for common patterns like emails (`user@example.com`) and phone numbers.
+</Callout>
+
+Enable in settings:
+
+1. Toggle "Auto-Anonymize" on.
+2. Review redacted query previews.
+3. Query proceeds safely.
+
+## Build Custom AI Agents
+
+Use the agent constructor to chain models and tools into workflows.
+
+<Expandable title="Agent Workflow Example" default-open="true">
+
+```mermaid
+graph LR
+    A[User Query] --> B[Model 1: Analyze]
+    B --> C[Model 2: Generate]
+    C --> D[Tool: Validate]
+    D --> E[Response]
+```
+
+Define via UI:
+- Step 1: Research (Gemini)
+- Step 2: Draft (Claude)
+- Step 3: Refine (GPT)
+
+</Expandable>
+
+## Access Private Local Models
+
+For ultra-sensitive data, switch to Private GPT models hosted on your infrastructure. No data leaves your environment.
+
+<Columns cols={2}>
+  <Card title="Benefits" icon="shield">
+    - Zero external sharing
+    - Credit-free usage
+    - Compliance-ready
+  </Card>
+  <Card title="Setup" icon="settings" horizontal>
+    Select "Private GPT" from model selector. Upload your fine-tuned model if needed.
+  </Card>
+</Columns>
+
+<Callout kind="success">
+  Ready to dive deeper? Check the [Quickstart](/quickstart) for hands-on setup.
+</Callout>

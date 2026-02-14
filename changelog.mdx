@@ -1,0 +1,114 @@
+---
+title: Changelog
+description: Track the latest updates, new features, and improvements in Cercle IA to stay informed about platform enhancements.
+---
+
+## Recent Updates
+
+Keep your Cercle IA experience current by reviewing these release notes. You receive notifications in your dashboard for major releases.
+
+<Callout kind="info">
+  Subscribe to our newsletter or enable dashboard notifications to get instant alerts about new features and critical fixes.
+</Callout>
+
+<Update label="2024-10-15" description="v1.3.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Integrated Gemini 2.0 and Perplexity models for enhanced research and analysis tasks
+- Added side-by-side response comparison for up to 5 models simultaneously
+- Introduced enhanced anonymization settings for Private GPT models, ensuring no data leaves your session
+
+## Improvements
+
+- Reduced average response latency by 25% across all OpenAI and Anthropic models
+- Improved UI for model switching with one-click presets for common tasks (coding, writing, research)
+
+## Bug Fixes
+
+- Fixed intermittent failures when switching between multimodal models
+- Resolved token count overflow in long-context conversations
+
+</Update>
+
+<Update label="2024-09-20" description="v1.2.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Launched Private GPT section with local hosting for confidential data processing
+- Added custom prompt templates library for frequent tasks like code review and content generation
+
+## Improvements
+
+- Optimized memory usage for multi-model chats, supporting up to 10 concurrent conversations
+- Enhanced search within chat history with semantic matching
+
+## Bug Fixes
+
+- Corrected authentication token refresh issues during extended sessions
+- Fixed export functionality for comparison responses to PDF and Markdown
+
+</Update>
+
+<Update label="2024-08-10" description="v1.1.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Core multi-model comparison engine supporting ChatGPT, Claude, Mistral, and more
+- Real-time model performance metrics dashboard
+- Basic anonymization for all cloud-based models
+
+## Breaking Changes
+
+- Updated API endpoints for model selection; migrate using the new `{model}` parameter
+
+## Bug Fixes
+
+- Stabilized initial login flow for beta users
+- Patched minor UI glitches in model selector
+
+</Update>
+
+## Version Summary
+
+| Version | Date       | Key Changes                  | Tags                  |
+|---------|------------|------------------------------|-----------------------|
+| v1.3.0  | 2024-10-15 | Gemini integration, latency improvements | feature, improvement |
+| v1.2.0  | 2024-09-20 | Private GPT, prompt templates | feature, bugfix      |
+| v1.1.0  | 2024-08-10 | Multi-model core, UI fixes   | feature, breaking    |
+
+## Upcoming Changes
+
+Stay tuned for these planned enhancements:
+
+<Columns cols={2}>
+  <Card title="v1.4.0 Preview" icon="zap" href="/changelog#v1-4-0">
+    Advanced workflow automation with chained model responses.
+  </Card>
+  <Card title="More Models" icon="cpu" href="/quickstart">
+    Llama 3.1 and Grok integrations for open-source power.
+  </Card>
+  <Card title="Enterprise Features" icon="shield" href="/authentication">
+    SOC 2 compliance and team collaboration tools.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  Check your dashboard settings to enable beta features early. Visit the [quickstart guide](/quickstart) for setup tips.
+</Callout>
+
+## How to Check for Updates
+
+Follow these steps to verify your Cercle IA version:
+
+<Steps>
+  <Step title="Access Dashboard" icon="monitor">
+    Log in at https://app.cercle-gpt.com.
+  </Step>
+  <Step title="View Settings" icon="settings">
+    Navigate to Account > Version Info.
+  </Step>
+  <Step title="Update if Needed" icon="download">
+    Click "Check for Updates" – auto-updates apply instantly for web app.
+  </Step>
+</Steps>
